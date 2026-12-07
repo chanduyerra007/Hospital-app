@@ -1,0 +1,2403 @@
+[
+ {
+  "id": "EX-B1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-BASE",
+  "test_name": "[SAMPLE] Baseline adult panel",
+  "category": "General",
+  "reason": "Sample rule: shown to every adult so you can see how a package looks.",
+  "factors": [
+   "Age 18 or over"
+  ],
+  "when": {
+   "q": "@age",
+   "op": "gte",
+   "v": 18
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-B2",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-BASE",
+  "test_name": "[SAMPLE] Baseline adult panel",
+  "category": "General",
+  "reason": "Sample rule: you said you have not had a health checkup before.",
+  "factors": [
+   "No previous checkup"
+  ],
+  "when": {
+   "q": "rt_prev",
+   "op": "eq",
+   "v": "no"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-BRAIN-0",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-BRAIN",
+  "test_name": "[SAMPLE] Brain and nervous system check",
+  "category": "Brain and nervous system",
+  "reason": "Sample rule: you told us about a known problem or concern with your brain and nervous system.",
+  "factors": [
+   "Brain and nervous system: concern reported"
+  ],
+  "when": {
+   "q": "brain_gate",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-BRAIN-1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-BRAIN",
+  "test_name": "[SAMPLE] Brain and nervous system check",
+  "category": "Brain and nervous system",
+  "reason": "Sample rule: you answered Yes to \u201cDo you have recurring headaches?\u201d",
+  "factors": [
+   "Do you have recurring headaches"
+  ],
+  "when": {
+   "q": "brain_1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-BRAIN-2",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-BRAIN",
+  "test_name": "[SAMPLE] Brain and nervous system check",
+  "category": "Brain and nervous system",
+  "reason": "Sample rule: you answered Yes to \u201cHave you experienced dizziness or balance difficulties?\u201d",
+  "factors": [
+   "Have you experienced dizziness or balance difficulties"
+  ],
+  "when": {
+   "q": "brain_2",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-BRAIN-3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-BRAIN",
+  "test_name": "[SAMPLE] Brain and nervous system check",
+  "category": "Brain and nervous system",
+  "reason": "Sample rule: you answered Yes to \u201cHave you ever been diagnosed with a neurological condition?\u201d",
+  "factors": [
+   "Have you ever been diagnosed with a neurological condition"
+  ],
+  "when": {
+   "q": "brain_3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-BRAIN-4",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-BRAIN",
+  "test_name": "[SAMPLE] Brain and nervous system check",
+  "category": "Brain and nervous system",
+  "reason": "Sample rule: you answered Yes to \u201cHave you experienced changes in memory or concentration?\u201d",
+  "factors": [
+   "Have you experienced changes in memory or concentration"
+  ],
+  "when": {
+   "q": "brain_4",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-BRAIN-C1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-BRAIN",
+  "test_name": "[SAMPLE] Brain and nervous system check",
+  "category": "Brain and nervous system",
+  "reason": "Sample rule: you are having symptoms from this right now.",
+  "factors": [
+   "Current symptoms"
+  ],
+  "when": {
+   "q": "brain_c1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-BRAIN-C3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-BRAIN",
+  "test_name": "[SAMPLE] Brain and nervous system check",
+  "category": "Brain and nervous system",
+  "reason": "Sample rule: you are currently receiving treatment for this.",
+  "factors": [
+   "Under treatment"
+  ],
+  "when": {
+   "q": "brain_c3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-BRAIN-TR",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-BRAIN",
+  "test_name": "[SAMPLE] Brain and nervous system check",
+  "category": "Brain and nervous system",
+  "reason": "Sample rule: you said this is getting worse.",
+  "factors": [
+   "Getting worse"
+  ],
+  "when": {
+   "q": "brain_trend",
+   "op": "eq",
+   "v": "worse"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-HEART-0",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-HEART",
+  "test_name": "[SAMPLE] Heart and cardiovascular system check",
+  "category": "Heart and cardiovascular system",
+  "reason": "Sample rule: you told us about a known problem or concern with your heart and cardiovascular system.",
+  "factors": [
+   "Heart and cardiovascular system: concern reported"
+  ],
+  "when": {
+   "q": "heart_gate",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-HEART-1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-HEART",
+  "test_name": "[SAMPLE] Heart and cardiovascular system check",
+  "category": "Heart and cardiovascular system",
+  "reason": "Sample rule: you answered Yes to \u201cHave you been diagnosed with high blood pressure?\u201d",
+  "factors": [
+   "Have you been diagnosed with high blood pressure"
+  ],
+  "when": {
+   "q": "heart_1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-HEART-2",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-HEART",
+  "test_name": "[SAMPLE] Heart and cardiovascular system check",
+  "category": "Heart and cardiovascular system",
+  "reason": "Sample rule: you answered Yes to \u201cHave you been diagnosed with a heart condition?\u201d",
+  "factors": [
+   "Have you been diagnosed with a heart condition"
+  ],
+  "when": {
+   "q": "heart_2",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-HEART-3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-HEART",
+  "test_name": "[SAMPLE] Heart and cardiovascular system check",
+  "category": "Heart and cardiovascular system",
+  "reason": "Sample rule: you answered Yes to \u201cDo you experience unusual breathlessness during routine activities?\u201d",
+  "factors": [
+   "Do you experience unusual breathlessness during routine activities"
+  ],
+  "when": {
+   "q": "heart_3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-HEART-4",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-HEART",
+  "test_name": "[SAMPLE] Heart and cardiovascular system check",
+  "category": "Heart and cardiovascular system",
+  "reason": "Sample rule: you answered Yes to \u201cHave you previously undergone a heart-related test?\u201d",
+  "factors": [
+   "Have you previously undergone a heart-related test"
+  ],
+  "when": {
+   "q": "heart_4",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-HEART-C1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-HEART",
+  "test_name": "[SAMPLE] Heart and cardiovascular system check",
+  "category": "Heart and cardiovascular system",
+  "reason": "Sample rule: you are having symptoms from this right now.",
+  "factors": [
+   "Current symptoms"
+  ],
+  "when": {
+   "q": "heart_c1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-HEART-C3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-HEART",
+  "test_name": "[SAMPLE] Heart and cardiovascular system check",
+  "category": "Heart and cardiovascular system",
+  "reason": "Sample rule: you are currently receiving treatment for this.",
+  "factors": [
+   "Under treatment"
+  ],
+  "when": {
+   "q": "heart_c3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-HEART-TR",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-HEART",
+  "test_name": "[SAMPLE] Heart and cardiovascular system check",
+  "category": "Heart and cardiovascular system",
+  "reason": "Sample rule: you said this is getting worse.",
+  "factors": [
+   "Getting worse"
+  ],
+  "when": {
+   "q": "heart_trend",
+   "op": "eq",
+   "v": "worse"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-LUNG-0",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LUNG",
+  "test_name": "[SAMPLE] Lungs and respiratory system check",
+  "category": "Lungs and respiratory system",
+  "reason": "Sample rule: you told us about a known problem or concern with your lungs and respiratory system.",
+  "factors": [
+   "Lungs and respiratory system: concern reported"
+  ],
+  "when": {
+   "q": "lung_gate",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-LUNG-1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LUNG",
+  "test_name": "[SAMPLE] Lungs and respiratory system check",
+  "category": "Lungs and respiratory system",
+  "reason": "Sample rule: you answered Yes to \u201cDo you have a persistent cough?\u201d",
+  "factors": [
+   "Do you have a persistent cough"
+  ],
+  "when": {
+   "q": "lung_1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-LUNG-2",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LUNG",
+  "test_name": "[SAMPLE] Lungs and respiratory system check",
+  "category": "Lungs and respiratory system",
+  "reason": "Sample rule: you answered Yes to \u201cDo you experience breathing difficulties?\u201d",
+  "factors": [
+   "Do you experience breathing difficulties"
+  ],
+  "when": {
+   "q": "lung_2",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-LUNG-3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LUNG",
+  "test_name": "[SAMPLE] Lungs and respiratory system check",
+  "category": "Lungs and respiratory system",
+  "reason": "Sample rule: you answered Yes to \u201cHave you been diagnosed with asthma or another respiratory condition?\u201d",
+  "factors": [
+   "Have you been diagnosed with asthma or another respiratory condition"
+  ],
+  "when": {
+   "q": "lung_3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-LUNG-4",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LUNG",
+  "test_name": "[SAMPLE] Lungs and respiratory system check",
+  "category": "Lungs and respiratory system",
+  "reason": "Sample rule: you answered Yes to \u201cHave you had recurring respiratory infections?\u201d",
+  "factors": [
+   "Have you had recurring respiratory infections"
+  ],
+  "when": {
+   "q": "lung_4",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-LUNG-C1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LUNG",
+  "test_name": "[SAMPLE] Lungs and respiratory system check",
+  "category": "Lungs and respiratory system",
+  "reason": "Sample rule: you are having symptoms from this right now.",
+  "factors": [
+   "Current symptoms"
+  ],
+  "when": {
+   "q": "lung_c1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-LUNG-C3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LUNG",
+  "test_name": "[SAMPLE] Lungs and respiratory system check",
+  "category": "Lungs and respiratory system",
+  "reason": "Sample rule: you are currently receiving treatment for this.",
+  "factors": [
+   "Under treatment"
+  ],
+  "when": {
+   "q": "lung_c3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-LUNG-TR",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LUNG",
+  "test_name": "[SAMPLE] Lungs and respiratory system check",
+  "category": "Lungs and respiratory system",
+  "reason": "Sample rule: you said this is getting worse.",
+  "factors": [
+   "Getting worse"
+  ],
+  "when": {
+   "q": "lung_trend",
+   "op": "eq",
+   "v": "worse"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-KIDNEY-0",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-KIDNEY",
+  "test_name": "[SAMPLE] Kidneys and urinary system check",
+  "category": "Kidneys and urinary system",
+  "reason": "Sample rule: you told us about a known problem or concern with your kidneys and urinary system.",
+  "factors": [
+   "Kidneys and urinary system: concern reported"
+  ],
+  "when": {
+   "q": "kidney_gate",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-KIDNEY-1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-KIDNEY",
+  "test_name": "[SAMPLE] Kidneys and urinary system check",
+  "category": "Kidneys and urinary system",
+  "reason": "Sample rule: you answered Yes to \u201cHave you been diagnosed with a kidney condition?\u201d",
+  "factors": [
+   "Have you been diagnosed with a kidney condition"
+  ],
+  "when": {
+   "q": "kidney_1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-KIDNEY-2",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-KIDNEY",
+  "test_name": "[SAMPLE] Kidneys and urinary system check",
+  "category": "Kidneys and urinary system",
+  "reason": "Sample rule: you answered Yes to \u201cHave you experienced changes in urination?\u201d",
+  "factors": [
+   "Have you experienced changes in urination"
+  ],
+  "when": {
+   "q": "kidney_2",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-KIDNEY-3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-KIDNEY",
+  "test_name": "[SAMPLE] Kidneys and urinary system check",
+  "category": "Kidneys and urinary system",
+  "reason": "Sample rule: you answered Yes to \u201cHave you had recurrent urinary infections?\u201d",
+  "factors": [
+   "Have you had recurrent urinary infections"
+  ],
+  "when": {
+   "q": "kidney_3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-KIDNEY-4",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-KIDNEY",
+  "test_name": "[SAMPLE] Kidneys and urinary system check",
+  "category": "Kidneys and urinary system",
+  "reason": "Sample rule: you answered Yes to \u201cHave you previously undergone kidney-related tests?\u201d",
+  "factors": [
+   "Have you previously undergone kidney-related tests"
+  ],
+  "when": {
+   "q": "kidney_4",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-KIDNEY-C1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-KIDNEY",
+  "test_name": "[SAMPLE] Kidneys and urinary system check",
+  "category": "Kidneys and urinary system",
+  "reason": "Sample rule: you are having symptoms from this right now.",
+  "factors": [
+   "Current symptoms"
+  ],
+  "when": {
+   "q": "kidney_c1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-KIDNEY-C3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-KIDNEY",
+  "test_name": "[SAMPLE] Kidneys and urinary system check",
+  "category": "Kidneys and urinary system",
+  "reason": "Sample rule: you are currently receiving treatment for this.",
+  "factors": [
+   "Under treatment"
+  ],
+  "when": {
+   "q": "kidney_c3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-KIDNEY-TR",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-KIDNEY",
+  "test_name": "[SAMPLE] Kidneys and urinary system check",
+  "category": "Kidneys and urinary system",
+  "reason": "Sample rule: you said this is getting worse.",
+  "factors": [
+   "Getting worse"
+  ],
+  "when": {
+   "q": "kidney_trend",
+   "op": "eq",
+   "v": "worse"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-LIVER-0",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LIVER",
+  "test_name": "[SAMPLE] Liver check",
+  "category": "Liver",
+  "reason": "Sample rule: you told us about a known problem or concern with your liver.",
+  "factors": [
+   "Liver: concern reported"
+  ],
+  "when": {
+   "q": "liver_gate",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-LIVER-1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LIVER",
+  "test_name": "[SAMPLE] Liver check",
+  "category": "Liver",
+  "reason": "Sample rule: you answered Yes to \u201cHave you been diagnosed with a liver condition?\u201d",
+  "factors": [
+   "Have you been diagnosed with a liver condition"
+  ],
+  "when": {
+   "q": "liver_1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-LIVER-2",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LIVER",
+  "test_name": "[SAMPLE] Liver check",
+  "category": "Liver",
+  "reason": "Sample rule: you answered Yes to \u201cHave you previously had abnormal liver test results?\u201d",
+  "factors": [
+   "Have you previously had abnormal liver test results"
+  ],
+  "when": {
+   "q": "liver_2",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-LIVER-3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LIVER",
+  "test_name": "[SAMPLE] Liver check",
+  "category": "Liver",
+  "reason": "Sample rule: you answered Yes to \u201cHave you experienced yellowing of the skin or eyes?\u201d",
+  "factors": [
+   "Have you experienced yellowing of the skin or eyes"
+  ],
+  "when": {
+   "q": "liver_3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-LIVER-4",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LIVER",
+  "test_name": "[SAMPLE] Liver check",
+  "category": "Liver",
+  "reason": "Sample rule: you answered Yes to \u201cHave you received treatment for a liver-related condition?\u201d",
+  "factors": [
+   "Have you received treatment for a liver-related condition"
+  ],
+  "when": {
+   "q": "liver_4",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-LIVER-C1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LIVER",
+  "test_name": "[SAMPLE] Liver check",
+  "category": "Liver",
+  "reason": "Sample rule: you are having symptoms from this right now.",
+  "factors": [
+   "Current symptoms"
+  ],
+  "when": {
+   "q": "liver_c1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-LIVER-C3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LIVER",
+  "test_name": "[SAMPLE] Liver check",
+  "category": "Liver",
+  "reason": "Sample rule: you are currently receiving treatment for this.",
+  "factors": [
+   "Under treatment"
+  ],
+  "when": {
+   "q": "liver_c3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-LIVER-TR",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LIVER",
+  "test_name": "[SAMPLE] Liver check",
+  "category": "Liver",
+  "reason": "Sample rule: you said this is getting worse.",
+  "factors": [
+   "Getting worse"
+  ],
+  "when": {
+   "q": "liver_trend",
+   "op": "eq",
+   "v": "worse"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-DIGEST-0",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-DIGEST",
+  "test_name": "[SAMPLE] Digestive system check",
+  "category": "Digestive system",
+  "reason": "Sample rule: you told us about a known problem or concern with your digestive system.",
+  "factors": [
+   "Digestive system: concern reported"
+  ],
+  "when": {
+   "q": "digest_gate",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-DIGEST-1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-DIGEST",
+  "test_name": "[SAMPLE] Digestive system check",
+  "category": "Digestive system",
+  "reason": "Sample rule: you answered Yes to \u201cDo you frequently experience abdominal discomfort?\u201d",
+  "factors": [
+   "Do you frequently experience abdominal discomfort"
+  ],
+  "when": {
+   "q": "digest_1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-DIGEST-2",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-DIGEST",
+  "test_name": "[SAMPLE] Digestive system check",
+  "category": "Digestive system",
+  "reason": "Sample rule: you answered Yes to \u201cDo you experience recurring acidity or heartburn?\u201d",
+  "factors": [
+   "Do you experience recurring acidity or heartburn"
+  ],
+  "when": {
+   "q": "digest_2",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-DIGEST-3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-DIGEST",
+  "test_name": "[SAMPLE] Digestive system check",
+  "category": "Digestive system",
+  "reason": "Sample rule: you answered Yes to \u201cHave you experienced persistent changes in bowel habits?\u201d",
+  "factors": [
+   "Have you experienced persistent changes in bowel habits"
+  ],
+  "when": {
+   "q": "digest_3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-DIGEST-4",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-DIGEST",
+  "test_name": "[SAMPLE] Digestive system check",
+  "category": "Digestive system",
+  "reason": "Sample rule: you answered Yes to \u201cHave you been diagnosed with a digestive condition?\u201d",
+  "factors": [
+   "Have you been diagnosed with a digestive condition"
+  ],
+  "when": {
+   "q": "digest_4",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-DIGEST-C1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-DIGEST",
+  "test_name": "[SAMPLE] Digestive system check",
+  "category": "Digestive system",
+  "reason": "Sample rule: you are having symptoms from this right now.",
+  "factors": [
+   "Current symptoms"
+  ],
+  "when": {
+   "q": "digest_c1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-DIGEST-C3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-DIGEST",
+  "test_name": "[SAMPLE] Digestive system check",
+  "category": "Digestive system",
+  "reason": "Sample rule: you are currently receiving treatment for this.",
+  "factors": [
+   "Under treatment"
+  ],
+  "when": {
+   "q": "digest_c3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-DIGEST-TR",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-DIGEST",
+  "test_name": "[SAMPLE] Digestive system check",
+  "category": "Digestive system",
+  "reason": "Sample rule: you said this is getting worse.",
+  "factors": [
+   "Getting worse"
+  ],
+  "when": {
+   "q": "digest_trend",
+   "op": "eq",
+   "v": "worse"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-BONE-0",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-BONE",
+  "test_name": "[SAMPLE] Bones and joints check",
+  "category": "Bones and joints",
+  "reason": "Sample rule: you told us about a known problem or concern with your bones and joints.",
+  "factors": [
+   "Bones and joints: concern reported"
+  ],
+  "when": {
+   "q": "bone_gate",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-BONE-1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-BONE",
+  "test_name": "[SAMPLE] Bones and joints check",
+  "category": "Bones and joints",
+  "reason": "Sample rule: you answered Yes to \u201cDo you experience recurring joint pain?\u201d",
+  "factors": [
+   "Do you experience recurring joint pain"
+  ],
+  "when": {
+   "q": "bone_1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-BONE-2",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-BONE",
+  "test_name": "[SAMPLE] Bones and joints check",
+  "category": "Bones and joints",
+  "reason": "Sample rule: you answered Yes to \u201cHave you been diagnosed with a bone or joint condition?\u201d",
+  "factors": [
+   "Have you been diagnosed with a bone or joint condition"
+  ],
+  "when": {
+   "q": "bone_2",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-BONE-3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-BONE",
+  "test_name": "[SAMPLE] Bones and joints check",
+  "category": "Bones and joints",
+  "reason": "Sample rule: you answered Yes to \u201cHave you experienced limitations in movement?\u201d",
+  "factors": [
+   "Have you experienced limitations in movement"
+  ],
+  "when": {
+   "q": "bone_3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-BONE-4",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-BONE",
+  "test_name": "[SAMPLE] Bones and joints check",
+  "category": "Bones and joints",
+  "reason": "Sample rule: you answered Yes to \u201cHave you previously had a fracture?\u201d",
+  "factors": [
+   "Have you previously had a fracture"
+  ],
+  "when": {
+   "q": "bone_4",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-BONE-C1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-BONE",
+  "test_name": "[SAMPLE] Bones and joints check",
+  "category": "Bones and joints",
+  "reason": "Sample rule: you are having symptoms from this right now.",
+  "factors": [
+   "Current symptoms"
+  ],
+  "when": {
+   "q": "bone_c1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-BONE-C3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-BONE",
+  "test_name": "[SAMPLE] Bones and joints check",
+  "category": "Bones and joints",
+  "reason": "Sample rule: you are currently receiving treatment for this.",
+  "factors": [
+   "Under treatment"
+  ],
+  "when": {
+   "q": "bone_c3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-BONE-TR",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-BONE",
+  "test_name": "[SAMPLE] Bones and joints check",
+  "category": "Bones and joints",
+  "reason": "Sample rule: you said this is getting worse.",
+  "factors": [
+   "Getting worse"
+  ],
+  "when": {
+   "q": "bone_trend",
+   "op": "eq",
+   "v": "worse"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-EYE-0",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-EYE",
+  "test_name": "[SAMPLE] Eyes check",
+  "category": "Eyes",
+  "reason": "Sample rule: you told us about a known problem or concern with your eyes.",
+  "factors": [
+   "Eyes: concern reported"
+  ],
+  "when": {
+   "q": "eye_gate",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-EYE-1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-EYE",
+  "test_name": "[SAMPLE] Eyes check",
+  "category": "Eyes",
+  "reason": "Sample rule: you answered Yes to \u201cDo you experience blurred vision?\u201d",
+  "factors": [
+   "Do you experience blurred vision"
+  ],
+  "when": {
+   "q": "eye_1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-EYE-2",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-EYE",
+  "test_name": "[SAMPLE] Eyes check",
+  "category": "Eyes",
+  "reason": "Sample rule: you answered Yes to \u201cDo you have an existing eye condition?\u201d",
+  "factors": [
+   "Do you have an existing eye condition"
+  ],
+  "when": {
+   "q": "eye_2",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-EYE-3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-EYE",
+  "test_name": "[SAMPLE] Eyes check",
+  "category": "Eyes",
+  "reason": "Sample rule: you answered Yes to \u201cDo you use glasses or contact lenses?\u201d",
+  "factors": [
+   "Do you use glasses or contact lenses"
+  ],
+  "when": {
+   "q": "eye_3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-EYE-C1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-EYE",
+  "test_name": "[SAMPLE] Eyes check",
+  "category": "Eyes",
+  "reason": "Sample rule: you are having symptoms from this right now.",
+  "factors": [
+   "Current symptoms"
+  ],
+  "when": {
+   "q": "eye_c1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-EYE-C3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-EYE",
+  "test_name": "[SAMPLE] Eyes check",
+  "category": "Eyes",
+  "reason": "Sample rule: you are currently receiving treatment for this.",
+  "factors": [
+   "Under treatment"
+  ],
+  "when": {
+   "q": "eye_c3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-EYE-TR",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-EYE",
+  "test_name": "[SAMPLE] Eyes check",
+  "category": "Eyes",
+  "reason": "Sample rule: you said this is getting worse.",
+  "factors": [
+   "Getting worse"
+  ],
+  "when": {
+   "q": "eye_trend",
+   "op": "eq",
+   "v": "worse"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-ENT-0",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-ENT",
+  "test_name": "[SAMPLE] Ear, nose and throat check",
+  "category": "Ear, nose and throat",
+  "reason": "Sample rule: you told us about a known problem or concern with your ear, nose and throat.",
+  "factors": [
+   "Ear, nose and throat: concern reported"
+  ],
+  "when": {
+   "q": "ent_gate",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-ENT-1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-ENT",
+  "test_name": "[SAMPLE] Ear, nose and throat check",
+  "category": "Ear, nose and throat",
+  "reason": "Sample rule: you answered Yes to \u201cDo you experience hearing difficulties?\u201d",
+  "factors": [
+   "Do you experience hearing difficulties"
+  ],
+  "when": {
+   "q": "ent_1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-ENT-2",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-ENT",
+  "test_name": "[SAMPLE] Ear, nose and throat check",
+  "category": "Ear, nose and throat",
+  "reason": "Sample rule: you answered Yes to \u201cDo you frequently experience ear infections?\u201d",
+  "factors": [
+   "Do you frequently experience ear infections"
+  ],
+  "when": {
+   "q": "ent_2",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-ENT-3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-ENT",
+  "test_name": "[SAMPLE] Ear, nose and throat check",
+  "category": "Ear, nose and throat",
+  "reason": "Sample rule: you answered Yes to \u201cDo you have recurring nasal or sinus problems?\u201d",
+  "factors": [
+   "Do you have recurring nasal or sinus problems"
+  ],
+  "when": {
+   "q": "ent_3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-ENT-4",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-ENT",
+  "test_name": "[SAMPLE] Ear, nose and throat check",
+  "category": "Ear, nose and throat",
+  "reason": "Sample rule: you answered Yes to \u201cDo you experience persistent throat problems?\u201d",
+  "factors": [
+   "Do you experience persistent throat problems"
+  ],
+  "when": {
+   "q": "ent_4",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-ENT-C1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-ENT",
+  "test_name": "[SAMPLE] Ear, nose and throat check",
+  "category": "Ear, nose and throat",
+  "reason": "Sample rule: you are having symptoms from this right now.",
+  "factors": [
+   "Current symptoms"
+  ],
+  "when": {
+   "q": "ent_c1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-ENT-C3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-ENT",
+  "test_name": "[SAMPLE] Ear, nose and throat check",
+  "category": "Ear, nose and throat",
+  "reason": "Sample rule: you are currently receiving treatment for this.",
+  "factors": [
+   "Under treatment"
+  ],
+  "when": {
+   "q": "ent_c3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-ENT-TR",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-ENT",
+  "test_name": "[SAMPLE] Ear, nose and throat check",
+  "category": "Ear, nose and throat",
+  "reason": "Sample rule: you said this is getting worse.",
+  "factors": [
+   "Getting worse"
+  ],
+  "when": {
+   "q": "ent_trend",
+   "op": "eq",
+   "v": "worse"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-SKIN-0",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-SKIN",
+  "test_name": "[SAMPLE] Skin check",
+  "category": "Skin",
+  "reason": "Sample rule: you told us about a known problem or concern with your skin.",
+  "factors": [
+   "Skin: concern reported"
+  ],
+  "when": {
+   "q": "skin_gate",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-SKIN-1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-SKIN",
+  "test_name": "[SAMPLE] Skin check",
+  "category": "Skin",
+  "reason": "Sample rule: you answered Yes to \u201cDo you have a recurring skin condition?\u201d",
+  "factors": [
+   "Do you have a recurring skin condition"
+  ],
+  "when": {
+   "q": "skin_1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-SKIN-2",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-SKIN",
+  "test_name": "[SAMPLE] Skin check",
+  "category": "Skin",
+  "reason": "Sample rule: you answered Yes to \u201cHave you noticed persistent skin changes?\u201d",
+  "factors": [
+   "Have you noticed persistent skin changes"
+  ],
+  "when": {
+   "q": "skin_2",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-SKIN-3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-SKIN",
+  "test_name": "[SAMPLE] Skin check",
+  "category": "Skin",
+  "reason": "Sample rule: you answered Yes to \u201cDo you experience recurring skin allergies?\u201d",
+  "factors": [
+   "Do you experience recurring skin allergies"
+  ],
+  "when": {
+   "q": "skin_3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-SKIN-4",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-SKIN",
+  "test_name": "[SAMPLE] Skin check",
+  "category": "Skin",
+  "reason": "Sample rule: you answered Yes to \u201cHave you consulted a dermatologist?\u201d",
+  "factors": [
+   "Have you consulted a dermatologist"
+  ],
+  "when": {
+   "q": "skin_4",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-SKIN-C1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-SKIN",
+  "test_name": "[SAMPLE] Skin check",
+  "category": "Skin",
+  "reason": "Sample rule: you are having symptoms from this right now.",
+  "factors": [
+   "Current symptoms"
+  ],
+  "when": {
+   "q": "skin_c1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-SKIN-C3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-SKIN",
+  "test_name": "[SAMPLE] Skin check",
+  "category": "Skin",
+  "reason": "Sample rule: you are currently receiving treatment for this.",
+  "factors": [
+   "Under treatment"
+  ],
+  "when": {
+   "q": "skin_c3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-SKIN-TR",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-SKIN",
+  "test_name": "[SAMPLE] Skin check",
+  "category": "Skin",
+  "reason": "Sample rule: you said this is getting worse.",
+  "factors": [
+   "Getting worse"
+  ],
+  "when": {
+   "q": "skin_trend",
+   "op": "eq",
+   "v": "worse"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-ENDO-0",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-ENDO",
+  "test_name": "[SAMPLE] Endocrine system check",
+  "category": "Endocrine system",
+  "reason": "Sample rule: you told us about a known problem or concern with your endocrine system.",
+  "factors": [
+   "Endocrine system: concern reported"
+  ],
+  "when": {
+   "q": "endo_gate",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-ENDO-1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-ENDO",
+  "test_name": "[SAMPLE] Endocrine system check",
+  "category": "Endocrine system",
+  "reason": "Sample rule: you answered Yes to \u201cHave you been diagnosed with diabetes?\u201d",
+  "factors": [
+   "Have you been diagnosed with diabetes"
+  ],
+  "when": {
+   "q": "endo_1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-ENDO-2",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-ENDO",
+  "test_name": "[SAMPLE] Endocrine system check",
+  "category": "Endocrine system",
+  "reason": "Sample rule: you answered Yes to \u201cHave you been diagnosed with a thyroid condition?\u201d",
+  "factors": [
+   "Have you been diagnosed with a thyroid condition"
+  ],
+  "when": {
+   "q": "endo_2",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-ENDO-3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-ENDO",
+  "test_name": "[SAMPLE] Endocrine system check",
+  "category": "Endocrine system",
+  "reason": "Sample rule: you answered Yes to \u201cHave you been diagnosed with another hormonal condition?\u201d",
+  "factors": [
+   "Have you been diagnosed with another hormonal condition"
+  ],
+  "when": {
+   "q": "endo_3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-ENDO-4",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-ENDO",
+  "test_name": "[SAMPLE] Endocrine system check",
+  "category": "Endocrine system",
+  "reason": "Sample rule: you answered Yes to \u201cAre you receiving treatment for an endocrine condition?\u201d",
+  "factors": [
+   "Are you receiving treatment for an endocrine condition"
+  ],
+  "when": {
+   "q": "endo_4",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-ENDO-C1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-ENDO",
+  "test_name": "[SAMPLE] Endocrine system check",
+  "category": "Endocrine system",
+  "reason": "Sample rule: you are having symptoms from this right now.",
+  "factors": [
+   "Current symptoms"
+  ],
+  "when": {
+   "q": "endo_c1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-ENDO-C3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-ENDO",
+  "test_name": "[SAMPLE] Endocrine system check",
+  "category": "Endocrine system",
+  "reason": "Sample rule: you are currently receiving treatment for this.",
+  "factors": [
+   "Under treatment"
+  ],
+  "when": {
+   "q": "endo_c3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-ENDO-TR",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-ENDO",
+  "test_name": "[SAMPLE] Endocrine system check",
+  "category": "Endocrine system",
+  "reason": "Sample rule: you said this is getting worse.",
+  "factors": [
+   "Getting worse"
+  ],
+  "when": {
+   "q": "endo_trend",
+   "op": "eq",
+   "v": "worse"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-REPRO-0",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-REPRO",
+  "test_name": "[SAMPLE] Reproductive system check",
+  "category": "Reproductive system",
+  "reason": "Sample rule: you told us about a known problem or concern with your reproductive system.",
+  "factors": [
+   "Reproductive system: concern reported"
+  ],
+  "when": {
+   "q": "repro_gate",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-REPRO-1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-REPRO",
+  "test_name": "[SAMPLE] Reproductive system check",
+  "category": "Reproductive system",
+  "reason": "Sample rule: you answered Yes to \u201cHave you been diagnosed with a reproductive health condition?\u201d",
+  "factors": [
+   "Have you been diagnosed with a reproductive health condition"
+  ],
+  "when": {
+   "q": "repro_1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-REPRO-2",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-REPRO",
+  "test_name": "[SAMPLE] Reproductive system check",
+  "category": "Reproductive system",
+  "reason": "Sample rule: you answered Yes to \u201cDo you have any current reproductive health concerns?\u201d",
+  "factors": [
+   "Do you have any current reproductive health concerns"
+  ],
+  "when": {
+   "q": "repro_2",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-REPRO-3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-REPRO",
+  "test_name": "[SAMPLE] Reproductive system check",
+  "category": "Reproductive system",
+  "reason": "Sample rule: you answered Yes to \u201cHave you previously consulted a specialist for these concerns?\u201d",
+  "factors": [
+   "Have you previously consulted a specialist for these concerns"
+  ],
+  "when": {
+   "q": "repro_3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-REPRO-4",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-REPRO",
+  "test_name": "[SAMPLE] Reproductive system check",
+  "category": "Reproductive system",
+  "reason": "Sample rule: you answered Yes to \u201cAre you currently receiving related treatment?\u201d",
+  "factors": [
+   "Are you currently receiving related treatment"
+  ],
+  "when": {
+   "q": "repro_4",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-REPRO-C1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-REPRO",
+  "test_name": "[SAMPLE] Reproductive system check",
+  "category": "Reproductive system",
+  "reason": "Sample rule: you are having symptoms from this right now.",
+  "factors": [
+   "Current symptoms"
+  ],
+  "when": {
+   "q": "repro_c1",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-REPRO-C3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-REPRO",
+  "test_name": "[SAMPLE] Reproductive system check",
+  "category": "Reproductive system",
+  "reason": "Sample rule: you are currently receiving treatment for this.",
+  "factors": [
+   "Under treatment"
+  ],
+  "when": {
+   "q": "repro_c3",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-REPRO-TR",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-REPRO",
+  "test_name": "[SAMPLE] Reproductive system check",
+  "category": "Reproductive system",
+  "reason": "Sample rule: you said this is getting worse.",
+  "factors": [
+   "Getting worse"
+  ],
+  "when": {
+   "q": "repro_trend",
+   "op": "eq",
+   "v": "worse"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-L1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LIFE",
+  "test_name": "[SAMPLE] Lifestyle review",
+  "category": "Lifestyle",
+  "reason": "Sample rule: you use, or used to use, tobacco.",
+  "factors": [
+   "Tobacco use"
+  ],
+  "when": {
+   "q": "tob",
+   "op": "in",
+   "v": [
+    "former",
+    "current"
+   ]
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-L2",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LIFE",
+  "test_name": "[SAMPLE] Lifestyle review",
+  "category": "Lifestyle",
+  "reason": "Sample rule: you drink alcohol at present.",
+  "factors": [
+   "Alcohol use"
+  ],
+  "when": {
+   "q": "alc",
+   "op": "eq",
+   "v": "current"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-L3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LIFE",
+  "test_name": "[SAMPLE] Lifestyle review",
+  "category": "Lifestyle",
+  "reason": "Sample rule: you said you are not regularly physically active.",
+  "factors": [
+   "Little physical activity"
+  ],
+  "when": {
+   "q": "act",
+   "op": "eq",
+   "v": "no"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-L4",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LIFE",
+  "test_name": "[SAMPLE] Lifestyle review",
+  "category": "Lifestyle",
+  "reason": "Sample rule: you often have trouble sleeping.",
+  "factors": [
+   "Poor sleep"
+  ],
+  "when": {
+   "q": "sl_trbl",
+   "op": "eq",
+   "v": "often"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-L5",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LIFE",
+  "test_name": "[SAMPLE] Lifestyle review",
+  "category": "Lifestyle",
+  "reason": "Sample rule: you rated your stress as high or very high.",
+  "factors": [
+   "High stress"
+  ],
+  "when": {
+   "q": "stress",
+   "op": "in",
+   "v": [
+    "4",
+    "5"
+   ]
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-L6",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LIFE",
+  "test_name": "[SAMPLE] Lifestyle review",
+  "category": "Lifestyle",
+  "reason": "Sample rule: you are exposed to dust, chemicals, noise or radiation at work.",
+  "factors": [
+   "Workplace exposure"
+  ],
+  "when": {
+   "q": "env_work",
+   "op": "has",
+   "v": [
+    "dust",
+    "chem",
+    "noise",
+    "rad"
+   ]
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-L8",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-LIFE",
+  "test_name": "[SAMPLE] Lifestyle review",
+  "category": "Lifestyle",
+  "reason": "Sample rule: you often eat fried or heavily processed food.",
+  "factors": [
+   "Diet"
+  ],
+  "when": {
+   "q": "fried",
+   "op": "eq",
+   "v": "daily"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-H1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-HIST",
+  "test_name": "[SAMPLE] Medical history review",
+  "category": "Medical history",
+  "reason": "Sample rule: you have a long-term medical condition.",
+  "factors": [
+   "Long-term condition"
+  ],
+  "when": {
+   "q": "cond_gate",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-H2",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-HIST",
+  "test_name": "[SAMPLE] Medical history review",
+  "category": "Medical history",
+  "reason": "Sample rule: you have had a hospital stay.",
+  "factors": [
+   "Hospital stay"
+  ],
+  "when": {
+   "q": "hos_gate",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-H3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-HIST",
+  "test_name": "[SAMPLE] Medical history review",
+  "category": "Medical history",
+  "reason": "Sample rule: you have had surgery.",
+  "factors": [
+   "Surgery"
+  ],
+  "when": {
+   "q": "sur_gate",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-H4",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-HIST",
+  "test_name": "[SAMPLE] Medical history review",
+  "category": "Medical history",
+  "reason": "Sample rule: you have had a blood transfusion.",
+  "factors": [
+   "Blood transfusion"
+  ],
+  "when": {
+   "q": "bt_gate",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-H5",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-HIST",
+  "test_name": "[SAMPLE] Medical history review",
+  "category": "Medical history",
+  "reason": "Sample rule: you have had a serious accident or injury.",
+  "factors": [
+   "Accident or injury"
+  ],
+  "when": {
+   "q": "acc_gate",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-M1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-MEDS",
+  "test_name": "[SAMPLE] Medication review",
+  "category": "Medical history",
+  "reason": "Sample rule: you take regular medicines.",
+  "factors": [
+   "Regular medicines"
+  ],
+  "when": {
+   "q": "md_gate",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-A1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-ALLERGY",
+  "test_name": "[SAMPLE] Allergy review",
+  "category": "Medical history",
+  "reason": "Sample rule: you have a known allergy.",
+  "factors": [
+   "Known allergy"
+  ],
+  "when": {
+   "q": "al_gate",
+   "op": "eq",
+   "v": "yes"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-F1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-FAM",
+  "test_name": "[SAMPLE] Family-risk review",
+  "category": "Family history",
+  "reason": "Sample rule: a parent, brother or sister has a reported condition.",
+  "factors": [
+   "Close relative with a condition"
+  ],
+  "when": {
+   "any_in": {
+    "group": "rel",
+    "where": {
+     "all": [
+      {
+       "q": "rt",
+       "op": "in",
+       "v": [
+        "mother",
+        "father",
+        "sib"
+       ]
+      },
+      {
+       "q": "cs",
+       "op": "eq",
+       "v": "yes"
+      }
+     ]
+    }
+   }
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-F2",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-FAM",
+  "test_name": "[SAMPLE] Family-risk review",
+  "category": "Family history",
+  "reason": "Sample rule: a relative has a condition confirmed by a doctor or report.",
+  "factors": [
+   "Confirmed family condition"
+  ],
+  "when": {
+   "any_in": {
+    "group": "rel",
+    "where": {
+     "any_in": {
+      "group": "cd",
+      "where": {
+       "q": "conf",
+       "op": "eq",
+       "v": "doc"
+      }
+     }
+    }
+   }
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-O1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-OTHER",
+  "test_name": "[SAMPLE] Review of the other problem you described",
+  "category": "Your main concern",
+  "reason": "Sample rule: you described a problem that is not in the organ list.",
+  "factors": [
+   "Other problem described"
+  ],
+  "when": {
+   "q": "organs",
+   "op": "has",
+   "v": [
+    "other"
+   ]
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-S1",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-MAIN",
+  "test_name": "[SAMPLE] Review of your main concern",
+  "category": "Your main concern",
+  "reason": "Sample rule: you described your problem as severe.",
+  "factors": [
+   "Severe problem"
+  ],
+  "when": {
+   "q": "sp_sev",
+   "op": "eq",
+   "v": "sev"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-S2",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-MAIN",
+  "test_name": "[SAMPLE] Review of your main concern",
+  "category": "Your main concern",
+  "reason": "Sample rule: you said it is getting worse.",
+  "factors": [
+   "Getting worse"
+  ],
+  "when": {
+   "q": "sp_trend",
+   "op": "eq",
+   "v": "worse"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-S3",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-MAIN",
+  "test_name": "[SAMPLE] Review of your main concern",
+  "category": "Your main concern",
+  "reason": "Sample rule: you have not yet seen a doctor about it.",
+  "factors": [
+   "No consultation yet"
+  ],
+  "when": {
+   "q": "sp_prev",
+   "op": "eq",
+   "v": "no"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ },
+ {
+  "id": "EX-S4",
+  "status": "example",
+  "active": true,
+  "test_id": "EX-COND",
+  "test_name": "[SAMPLE] Review of your existing condition",
+  "category": "Your main concern",
+  "reason": "Sample rule: you came because of an existing medical condition.",
+  "factors": [
+   "Existing condition"
+  ],
+  "when": {
+   "q": "reason",
+   "op": "eq",
+   "v": "exist"
+  },
+  "unless": null,
+  "interval": null,
+  "source": "EXAMPLE rule, not a clinical guideline"
+ }
+]
